@@ -1,7 +1,7 @@
 //introduction to graph
 //  It is same like tree with difference that 
         // - one node can connect to multiple other nodes
-        // - nodes can be bi-directional
+        // - nodes can be un-directional and directional
         //  example 
         //here give some examples with graph drawn and arraylist representation
 
@@ -12,7 +12,7 @@
 //       1      
 //   2       3
 //       4
-//the above is a graph with 4-e and 4-v (assume there are 4 edges connecting each of them)
+//the above is a graph with 6-e and 4-v (assume there are 4 edges connecting each of them)
 // 4 X 4 matrix
 //   1   2   3  4
 // 1 0   1   1  1
