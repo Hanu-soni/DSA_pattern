@@ -84,6 +84,11 @@ class Node {
     }
 }
 
+
+https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
+
+
+
 2. Word Ladder - I 
 
 Given are the two distinct words startWord and targetWord, and a list denoting wordList of unique words of equal lengths. Find the length of the shortest transformation sequence from startWord to targetWord.
@@ -95,6 +100,10 @@ Only one letter can be changed in each transformation.
 Each transformed word must exist in the wordList including the targetWord.
 startWord may or may not be part of the wordList
 
+
+//      des<--der-->dgr-->dgt------>dfr
+//des-[der]   der-[dgr,dfr]   dfr-[der,dfs] dgt-[]  dfs-[dfr]
+
 Input:
 wordList = {"des","der","dfr","dgt","dfs"}
 startWord = "der", targetWord = "dfs"
@@ -102,7 +111,11 @@ Output:
 3
 Explanation: 
 The length of the smallest transformation sequence from "der" to 
-"dfs" is 3 i.e. "der" -> (replace ‘e’ by ‘f’) -> "dfr" -> (replace ‘r’ by ‘s’)  -> "dfs". So, it takes 3 different strings for us to reach the targetWord. Each of these strings are present in the wordList.
+"dfs" is 3 i.e. "der" -> (replace ‘e’ by ‘f’) -> "dfr" -> (replace ‘r’ by ‘s’)  -> "dfs". So, it takes 3 different strings for us
+to reach the targetWord. Each of these strings are present in the wordList.
+
+https://leetcode.com/problems/word-ladder/submissions/2209168508/
+
 
 Solution:
 
@@ -157,7 +170,9 @@ class Solution {
       
             
             if (word.equals(targetWord) == true) return steps;
-
+            queue-->eer,      dfr,def,
+            //der--->dfr     [eer,def,dfr]
+            //aer--->
             
             for (int i = 0; i < word.length(); i++) {
                 for (char ch = 'a'; ch <= 'z'; ch++) {
@@ -181,7 +196,8 @@ class Solution {
 
 3. Course Schedule 1 and 2
 
-Problem Statement I (Course Schedule): There are a total of n tasks you have to pick, labeled from 0 to n-1. Some tasks may have prerequisites tasks, for example, to pick task 0 you have to first finish tasks 1, which is expressed as a pair: [0, 1]
+Problem Statement I (Course Schedule): There are a total of n tasks you have to pick, labeled from 0 to n-1. Some tasks may have prerequisites tasks, for example, 
+to pick task 0 you have to first finish tasks 1, which is expressed as a pair: [0, 1]
 
 Given the total number of n tasks and a list of prerequisite pairs of size m. Find the order of tasks you should pick to finish all tasks.
 
@@ -203,9 +219,11 @@ First, we will finish task 3. Then we will finish task 2, task 1, and task 0.
 
 Solution: Practice
 
+
 4. Shortest Distance in a Binary Maze
 
-Given an n * m matrix grid where each element can either be 0 or 1. You need to find the shortest distance between a given source cell to a destination cell. The path can only be created out of a cell if its value is 1. 
+Given an n * m matrix grid where each element can either be 0 or 1. You need to find the shortest distance between a given source cell to a destination cell.
+The path can only be created out of a cell if its value is 1. 
 
 If the path is not possible between the source cell and the destination cell, then return -1.
 
@@ -246,7 +264,1115 @@ M[3][3] = {{ 0, 3, 2 },
 Output : Yes 
 Explanation:
 
-Solution: Practice
+Solution: Practice.
+https://www.geeksforgeeks.org/problems/find-whether-path-exist5238/1
+https://leetcode.com/submissions/detail/2209493047/
 
 
 
+
+
+
+{message: "Session updated",…}
+meeting
+: 
+{_id: "6b1405b35dea32a3896c78a5", host: "67b63c56857255c67db0fc8d",…}
+message
+: 
+"Session updated"
+subscription
+: 
+{,…}
+bookingAmount
+: 
+{confirmedBy: null, confirmedAt: null, amount: 0, isConfirmed: false, unallocated: 0}
+companyFundedAt
+: 
+null
+companyFundedBy
+: 
+null
+couponDetails
+: 
+[{coupon: "67b5ab788c6514289ce454e9", amountBeforeCoupon: 42000, amountAfterCoupon: 39648,…}]
+createdAt
+: 
+"2026-06-28T12:11:07.715Z"
+description
+: 
+"want to switch to product based company for stability and growth."
+discountPercentOnPrice
+: 
+0
+domainTags
+: 
+null
+domains
+: 
+null
+emiDetails
+: 
+{totalAmount: 0, emiDuration: 0, numberOfEmis: 3, startDate: "2026-06-28T00:00:00.000Z"}
+emiEnabledAt
+: 
+"2026-07-22T20:31:08.713Z"
+emiEnabledBy
+: 
+"66f43858fc3f822b525d246a"
+emiHold
+: 
+{since: null, previousStatus: null, emiIndex: null, tracker: null}
+emiTracker
+: 
+[,…]
+0
+: 
+{upiClaim: {paymentRequest: null}, paymentTransaction: null, paymentSource: null, amountPaid: 13216,…}
+1
+: 
+{upiClaim: {paymentRequest: null}, paymentTransaction: null, paymentSource: null, amountPaid: 13216,…}
+2
+: 
+{upiClaim: {paymentRequest: null}, paymentTransaction: null, paymentSource: null, amountPaid: 13216,…}
+emiTrackerUpdatedAt
+: 
+"2026-09-03T06:20:15.273Z"
+emiTrackerUpdatedBy
+: 
+"6a378dde7a11c7af8e5dc3fa"
+feedback
+: 
+{mentor: [], mentee: []}
+isActive
+: 
+true
+isAdminGranted
+: 
+false
+isCompanyFunded
+: 
+false
+isEmiAvailable
+: 
+true
+isGoodiesAvailable
+: 
+false
+isPaused
+: 
+false
+isUpgradeEmiAvailable
+: 
+false
+isUpgradedByOps
+: 
+false
+jobReferralEvaluation
+: 
+{scores: {resume: 0, linkedIn: 0, mockInterview: 0, communication: 0}, readinessScore: 0,…}
+jobReferralResume
+: 
+{fileName: "", url: "", fileId: "", uploadedAt: null, uploadedBy: null}
+mentor
+: 
+"67b63c56857255c67db0fc8d"
+mentorApprovalUnlocked
+: 
+false
+mentorApprovalUnlockedAt
+: 
+null
+mentorApprovedAt
+: 
+"2026-10-26T15:27:34.535Z"
+mentorApprovedBy
+: 
+"67b63c56857255c67db0fc8d"
+mentorPaymentDeclinedStatus
+: 
+{status: false, remarks: "N/A", segment: []}
+mentorPayoutCycle
+: 
+{1: {mentor: "64de26fd32bea834d1a056c8", date: "2026-08-10T00:00:00.000Z", month: "August 2026",…},…}
+notes
+: 
+"24 Oct - His mentorship is going well, recently he changes his mentor.\n30th Aug- DNP-Texted// will pay after getting salary"
+pauseDetails
+: 
+{activePause: {isBalanceApplicable: false, createdAt: "2026-06-28T12:11:07.702Z"}, isPaused: false,…}
+paymentId
+: 
+"6a4110b9a4326b0e18eb593c"
+paymentRequest
+: 
+"6a410f5ca4326b0e18e98224"
+reassignedMentor
+: 
+["64de26fd32bea834d1a056c8"]
+refundPolicyPdfUrl
+: 
+null
+refundPolicySentAt
+: 
+null
+startedFromSession
+: 
+null
+subscriptionEndDate
+: 
+"2026-12-30T19:19:15.254Z"
+subscriptionFlow
+: 
+"DiscoverFlow"
+subscriptionPlan
+: 
+{pauseConfig: {maxPauseDays: 42}, name: "Six Pack", durationInMonths: 6,…}
+subscriptionStartDate
+: 
+"2026-06-28T22:23:12.268Z"
+subscriptionStatus
+: 
+"Approved"
+updatedAt
+: 
+"2026-12-05T16:42:58.941Z"
+upgradeEmiEnabledAt
+: 
+null
+upgradeEmiEnabledBy
+: 
+null
+upgradeEmiTracker
+: 
+[]
+upgradeEmiTrackerUpdatedAt
+: 
+null
+upgradeEmiTrackerUpdatedBy
+: 
+null
+upgradeFlow
+: 
+[]
+user
+: 
+"6a29776c25c09814c02de44e"
+__v
+: 
+3
+_id
+: 
+"6a410f5ba4326b0e18e97fe5"
+
+
+
+
+
+
+{,…}
+bookingAmount
+: 
+{confirmedBy: null, confirmedAt: null, amount: 0, isConfirmed: false, unallocated: 0}
+amount
+: 
+0
+confirmedAt
+: 
+null
+confirmedBy
+: 
+null
+isConfirmed
+: 
+false
+unallocated
+: 
+0
+companyFundedAt
+: 
+null
+companyFundedBy
+: 
+null
+couponDetails
+: 
+[{coupon: "67b5ab788c6514289ce454e9", amountBeforeCoupon: 42000, amountAfterCoupon: 39648,…}]
+createdAt
+: 
+"2026-06-28T12:11:07.715Z"
+description
+: 
+"want to switch to product based company for stability and growth."
+discountPercentOnPrice
+: 
+0
+domainTags
+: 
+null
+domains
+: 
+null
+emiDetails
+: 
+{totalAmount: 0, emiDuration: 0, numberOfEmis: 3, startDate: "2026-06-28T00:00:00.000Z"}
+emiEnabledAt
+: 
+"2026-07-22T20:31:08.713Z"
+emiEnabledBy
+: 
+"66f43858fc3f822b525d246a"
+emiHold
+: 
+{since: null, previousStatus: null, emiIndex: null, tracker: null}
+emiTracker
+: 
+[,…]
+emiTrackerUpdatedAt
+: 
+"2026-09-03T06:20:15.273Z"
+emiTrackerUpdatedBy
+: 
+"6a378dde7a11c7af8e5dc3fa"
+feedback
+: 
+{mentor: [], mentee: []}
+mentee
+: 
+[]
+mentor
+: 
+[]
+isActive
+: 
+true
+isAdminGranted
+: 
+false
+isCompanyFunded
+: 
+false
+isEmiAvailable
+: 
+true
+isGoodiesAvailable
+: 
+false
+isPaused
+: 
+false
+isUpgradeEmiAvailable
+: 
+false
+isUpgradedByOps
+: 
+false
+jobReferralEvaluation
+: 
+{scores: {resume: 0, linkedIn: 0, mockInterview: 0, communication: 0}, readinessScore: 0,…}
+jobReferralResume
+: 
+{fileName: "", url: "", fileId: "", uploadedAt: null, uploadedBy: null}
+mentor
+: 
+{pauseMentorship: {startDate: null, endDate: null, isPause: false},…}
+AppDownloaded
+: 
+true
+about
+: 
+"I have spent more than a decade in IT industry working on different technologies, products and businesses, both as a individual contributor and as a mentor and manager to seasoned engineers. I also have a strong passion to connect with fellow engineers and students who wants to grow their career and I am fortunate to get the opportunity to connect, guide and share my knowledge with 500+ mentees coming from different domains and experience level. It makes me extremely happy to share that we have been privileged to manage 100% success rate in terms of achieving individual career goal. From my several years of experience what I have learned, I would love to guide you to progress in your career and achieve the goals you have set for yourself. Looking forward to connect with you."
+accept_terms
+: 
+false
+activeSubscriptionsCount
+: 
+3
+address
+: 
+null
+adminPermissions
+: 
+{allowLongTermSubscriptions: true, allowBootcamps: false, finalApproval: true, allowFreeSession: true}
+allowAudioSessions
+: 
+true
+allowBroadcast
+: 
+true
+allowCalls
+: 
+true
+allowEmail
+: 
+true
+allowInvites
+: 
+true
+allowLongTermSubscriptions
+: 
+true
+allowNotifications
+: 
+true
+audioSessionCharge
+: 
+149
+bio
+: 
+"I have spent more than a decade in IT industry working on different technologies, products and businesses, both as a individual contributor and as a mentor and manager to seasoned engineers. I also have a strong passion to connect with fellow engineers and students who wants to grow their career and I am fortunate to get the opportunity to connect, guide and share my knowledge with 500+ mentees coming from different domains and experience level. It makes me extremely happy to share that we have been privileged to manage 100% success rate in terms of achieving individual career goal. From my several years of experience what I have learned, I would love to guide you to progress in your career and achieve the goals you have set for yourself. Looking forward to connect with you."
+careerUpdates
+: 
+["6772c8f4ae97b668165fea4c"]
+communicationLanguages
+: 
+[]
+communityNotificationsOff
+: 
+[]
+competitive_profiles
+: 
+[]
+consentForMentorship
+: 
+{isAgreed: true, onDate: "1970-01-01T00:00:00.001Z"}
+countryCode
+: 
+"INR"
+createdAt
+: 
+"2025-02-19T20:17:26.216Z"
+dev_profiles
+: 
+[]
+dob
+: 
+null
+domainTags
+: 
+["647b21a77e2cf4598bc02168", "647b21ab7e2cf4598bc0216f", "65991bb8b7f575339ab6e9f4",…]
+0
+: 
+"647b21a77e2cf4598bc02168"
+1
+: 
+"647b21ab7e2cf4598bc0216f"
+2
+: 
+"65991bb8b7f575339ab6e9f4"
+3
+: 
+"68ba7649f0f6eac70c366053"
+4
+: 
+"68ba7666f0f6eac70c3671f0"
+5
+: 
+"68ba7672f0f6eac70c369246"
+6
+: 
+"68ba7679f0f6eac70c369f23"
+domains
+: 
+["67631f5cfdb35eaa8c77bd1a", "68ba72baf0f6eac70c3133b1", "68f6f7047b8627cf9f368aeb"]
+dpAbVariant
+: 
+null
+education
+: 
+[]
+email
+: 
+"souvik10k@gmail.com"
+experiences
+: 
+[]
+fb_user_id
+: 
+null
+followers
+: 
+["6aa9314f9f1bf4a2f2f036ec", "6aa94e6f9f1bf4a2f207e2e5", "6aa95b179f1bf4a2f2126337",…]
+0
+: 
+"6aa9314f9f1bf4a2f2f036ec"
+1
+: 
+"6aa94e6f9f1bf4a2f207e2e5"
+2
+: 
+"6aa95b179f1bf4a2f2126337"
+3
+: 
+"6aa95c309f1bf4a2f2130393"
+followersCount
+: 
+4
+following
+: 
+[]
+followingsCount
+: 
+0
+fullTimeSessionCapacity
+: 
+10
+gender
+: 
+"male"
+gmail_user_id
+: 
+null
+google_calendar_refresh_token
+: 
+null
+hiredPeersCount
+: 
+0
+invitesGroup
+: 
+[]
+isCreator
+: 
+false
+isDeleted
+: 
+false
+isPaidUser
+: 
+{isPaid: false, dpPurchasedHistory: []}
+dpPurchasedHistory
+: 
+[]
+isPaid
+: 
+false
+isVerifiedEmail
+: 
+true
+is_mentor
+: 
+true
+is_private
+: 
+true
+is_superActiveMentor
+: 
+false
+joinedGroup
+: 
+[]
+lastActive
+: 
+"2026-12-05T16:42:20.512Z"
+lastReadGlobalAt
+: 
+"2026-09-19T17:55:42.149Z"
+lastSeenGlobalAt
+: 
+"2026-12-05T13:03:13.066Z"
+lastSidebarVisit
+: 
+{key: "home", route: "/home", visitedAt: "2026-12-05T15:30:47.750Z"}
+linkedinProfileLink
+: 
+"https://www.linkedin.com/in/souvik-pani-061993"
+mentorCardTag
+: 
+null
+name
+: 
+"Souvik"
+nextAvailableSessionDate
+: 
+null
+pauseMentorship
+: 
+{startDate: null, endDate: null, isPause: false}
+phoneNumber
+: 
+"UIYjqcXOhg1KVuXZCyxpB3Dysp2Y7DbPBdClrHD30nc="
+posts
+: 
+[]
+postsCount
+: 
+0
+profilePic
+: 
+"https://cdn.propeers.in/non-avatar67b63c56857255c67db0fc8d1786042631735"
+profilePicKey
+: 
+"non-avatar67b63c56857255c67db0fc8d1786042631735"
+provider
+: 
+"local"
+pushTokens
+: 
+["ExponentPushToken[VZPZueJZvbNBixohV-2qXX]"]
+qna
+: 
+[]
+qnaCount
+: 
+0
+ratedSessionCount
+: 
+11
+reminder
+: 
+0
+reports
+: 
+[]
+resetPasswordExpires
+: 
+null
+resetPasswordToken
+: 
+null
+revampIntroSeenAt
+: 
+"2026-12-04T08:38:21.139Z"
+role
+: 
+"6452a81f6b36d6592867c33a"
+sessionCharge
+: 
+200
+sessionCount
+: 
+6
+sessionPricing
+: 
+{isActive: true,…}
+showFirstVisitPage
+: 
+{launchYourProfile: false}
+social_profiles
+: 
+[{platform: "Github", url: "", followersCount: 0, _id: "6aba6217e7ff6802cfd31df7",…},…]
+state
+: 
+null
+stories
+: 
+[]
+streamClientToken
+: 
+"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNjdiNjNjNTY4NTcyNTVjNjdkYjBmYzhkIn0.xcx36kozPjwUZvDsGEeWDTufUWERu4BhieFl4FHh0Mg"
+totalExperience
+: 
+10
+totalRating
+: 
+51
+trackingData
+: 
+{firstSyncedAt: null, initialUtmCampaign: null, initialUtmMedium: null, initialUtmSource: null,…}
+firstSyncedAt
+: 
+null
+initialCountryCode
+: 
+"IN"
+initialUtmCampaign
+: 
+null
+initialUtmMedium
+: 
+null
+initialUtmSource
+: 
+null
+latestCountryCode
+: 
+"IN"
+latestUtmCampaign
+: 
+"dsa-bootcamp-lowest-aug-27th"
+latestUtmMedium
+: 
+"email-admin"
+latestUtmSource
+: 
+"organic"
+updatedAt
+: 
+"2026-12-05T16:42:20.513Z"
+userAchievements
+: 
+[]
+userEducations
+: 
+[{university: "Maulana Abul Kalam Azad University of Technology",…}]
+0
+: 
+{university: "Maulana Abul Kalam Azad University of Technology",…}
+userExperiences
+: 
+[{designation: "Senior Software Engineer", designationId: "64a2f1352c9a0b25bc417235",…},…]
+userRole
+: 
+"working professional"
+username
+: 
+"souvikpani"
+uuid
+: 
+"YLKkQ83ZBOVWCeQN"
+__v
+: 
+19
+_id
+: 
+"67b63c56857255c67db0fc8d"
+mentorApprovalUnlocked
+: 
+false
+mentorApprovalUnlockedAt
+: 
+null
+mentorApprovedAt
+: 
+"2026-10-26T15:27:34.535Z"
+mentorApprovedBy
+: 
+"67b63c56857255c67db0fc8d"
+mentorPaymentDeclinedStatus
+: 
+{status: false, remarks: "N/A", segment: []}
+mentorPayoutCycle
+: 
+{}
+pauseDetails
+: 
+{activePause: {isBalanceApplicable: false, createdAt: "2026-06-28T12:11:07.702Z"}, isPaused: false,…}
+activePause
+: 
+{isBalanceApplicable: false, createdAt: "2026-06-28T12:11:07.702Z"}
+history
+: 
+[]
+isPaused
+: 
+false
+pauseDaysUsed
+: 
+0
+totalPauseDaysAllowed
+: 
+42
+paymentId
+: 
+"6a4110b9a4326b0e18eb593c"
+paymentRequest
+: 
+"6a410f5ca4326b0e18e98224"
+reassignedMentor
+: 
+["64de26fd32bea834d1a056c8"]
+refundPolicyPdfUrl
+: 
+null
+refundPolicySentAt
+: 
+null
+startedFromSession
+: 
+null
+subscriptionEndDate
+: 
+"2026-12-30T19:19:15.254Z"
+subscriptionFlow
+: 
+"DiscoverFlow"
+subscriptionPlan
+: 
+{pauseConfig: {maxPauseDays: 42}, name: "Six Pack", durationInMonths: 6,…}
+subscriptionStartDate
+: 
+"2026-06-28T22:23:12.268Z"
+subscriptionStatus
+: 
+"Approved"
+updatedAt
+: 
+"2026-12-05T16:42:58.941Z"
+upgradeEmiEnabledAt
+: 
+null
+upgradeEmiEnabledBy
+: 
+null
+upgradeEmiTracker
+: 
+[]
+upgradeEmiTrackerUpdatedAt
+: 
+null
+upgradeEmiTrackerUpdatedBy
+: 
+null
+upgradeFlow
+: 
+[]
+user
+: 
+{pauseMentorship: {isPause: false, startDate: null, endDate: null},…}
+AppDownloaded
+: 
+false
+about
+: 
+null
+accept_terms
+: 
+false
+activeSubscriptionsCount
+: 
+0
+address
+: 
+"digamber chowk , jorhat , Assam"
+adminPermissions
+: 
+{allowLongTermSubscriptions: false, allowBootcamps: false, allowFreeSession: false,…}
+allowAudioSessions
+: 
+false
+allowBroadcast
+: 
+true
+allowCalls
+: 
+true
+allowEmail
+: 
+true
+allowInvites
+: 
+true
+allowLongTermSubscriptions
+: 
+false
+allowNotifications
+: 
+true
+audioSessionCharge
+: 
+149
+bio
+: 
+null
+careerUpdates
+: 
+[]
+communicationLanguages
+: 
+[]
+communityNotificationsOff
+: 
+[]
+competitive_profiles
+: 
+[]
+countryCode
+: 
+"INR"
+createdAt
+: 
+"2026-06-10T14:40:44.883Z"
+dev_profiles
+: 
+[]
+dob
+: 
+null
+domainTags
+: 
+[]
+domains
+: 
+["67631fa5fdb35eaa8c77befa"]
+0
+: 
+"67631fa5fdb35eaa8c77befa"
+dpAbVariant
+: 
+"A"
+education
+: 
+[]
+email
+: 
+"pankajsoni93444@gmail.com"
+experiences
+: 
+[]
+fb_user_id
+: 
+null
+followers
+: 
+[]
+followersCount
+: 
+0
+following
+: 
+[]
+followingsCount
+: 
+0
+fullTimeSessionCapacity
+: 
+10
+gender
+: 
+"not selected"
+gmail_user_id
+: 
+null
+google_calendar_refresh_token
+: 
+null
+hiredPeersCount
+: 
+0
+invitesGroup
+: 
+[]
+isCreator
+: 
+false
+isDeleted
+: 
+false
+isPaidUser
+: 
+{isPaid: false, dpPurchasedHistory: []}
+isVerifiedEmail
+: 
+true
+is_mentor
+: 
+false
+is_private
+: 
+true
+is_superActiveMentor
+: 
+false
+joinedGroup
+: 
+["694a777fef548ef23afa43f7", "666000e8f08df3cedfdb5be5", "68771fc53bb784244a40ca4f",…]
+0
+: 
+"694a777fef548ef23afa43f7"
+1
+: 
+"666000e8f08df3cedfdb5be5"
+2
+: 
+"68771fc53bb784244a40ca4f"
+3
+: 
+"6660001ef08df3cedfdb5046"
+lastActive
+: 
+"2026-12-05T16:42:58.617Z"
+lastEmailOpenAt
+: 
+"2026-11-30T17:15:40.823Z"
+lastReadGlobalAt
+: 
+"2026-06-29T08:34:56.648Z"
+lastSeenGlobalAt
+: 
+"2026-11-26T07:36:22.279Z"
+lastSidebarVisit
+: 
+{key: "inbox", route: "/inbox/YLKkQ83ZBOVWCeQN", visitedAt: "2026-12-05T16:42:18.196Z"}
+key
+: 
+"inbox"
+route
+: 
+"/inbox/YLKkQ83ZBOVWCeQN"
+visitedAt
+: 
+"2026-12-05T16:42:18.196Z"
+mentorCardTag
+: 
+null
+name
+: 
+"Pankaj Soni"
+nextAvailableSessionDate
+: 
+null
+pauseMentorship
+: 
+{isPause: false, startDate: null, endDate: null}
+endDate
+: 
+null
+isPause
+: 
+false
+startDate
+: 
+null
+phoneNumber
+: 
+"UIYjqcXOhg1KVuXZCyxpB0tXkAGWMQOMWWGt61/Zgik="
+posts
+: 
+[]
+postsCount
+: 
+0
+profilePic
+: 
+"https://lh3.googleusercontent.com/a-/ALV-UjUcVYhIQpLNv7y4feCs7FiEq1BeXgjLMl4oKOLQGEwnujce8jg5xaFVm7GKT5barBKFomedw_zkcX0VOVPSv2IG7NRJ7dBzC5GPdF0Dgvw74EQcyQm3RtsMCh1dIuu-8x2lUspFrGZrZ_Msz-2HUkuVr8LRlhsuLaGK5DhLk16WiagE2HqKqFGQsZFAlyqc2J0jeqjWtffQQsiW30YrnwSCTb4FWeIQ3dLo9OACHpVK8MgmHNE4w68k3rwtOBWaWj3vBg0-ZVZXdJr-TvrSbuuylxLhSZQpRWpEDX3d8eNZb_RRTCf6OlZeBFV19gOymN7Y1CPmOVpiXxBQhq0sJN8lYx_9wblY8ggPRgrUgR9OOaqT9OUshTxjY5nguDEMF-kAZ5zf7RRk32H9RQX7iqkjJqDOUJukmw-iJx9LbowkTcLj8xqvvK7cxlxlcEwSiFT3YAD3eZDwyhl6pdgrhv_wL0mC_Wnr3ZC-tXeUriolO40SMX0xGvhK5jLOTxFkDw3TWCS_h8_9lDEz_klCXg6oog5poTydp22i7M3Zh5te7u3Au4D8gOeHdnT4h-guhyM0E5VQWFkV7AuPlDfdUwubOKmNZoh7qwozJd6lGpKuc4sCdOymGdEEqRRCBZdDq-7536egocO0AkJBdN6PZWavgZsl969FdBTr7kwXzOlAP15q3x-FbOnSv9N38yTNGd0AQ1yLM2wbteNzrEDt8RhzRrZamaUEQYidcUGZirwkAU3VgpDp-O_FIh9AD0ZcDrgevqPy9LLNL4XEElu3zArPxCsOunhpZa8AWL9jvecAWKGHg2PCi5g_qbdNBynptu7Yxu1izZouZhFJuZJLFSQV3XEfpeDdc1LlRKHBSZ-IPpFmQ8e5T-lRmDE-TI-TQX4nic9revEZNDA6oBX-pXuhyqgPMW5Wqikh8SrqNv8XRICIdlZHtp_sm_60oOypIihVfYNnj3THBFRXj6ocs2IPfdF_eBObsnM1Z8mkCFJwe01X5Mk2HoFGkbcsQSkv_UjG9WtaD7I17FLt-_DyHzX7LFcCGq8HBjlq6M-NcNuWor7SniFopho=s96-c"
+profilePicKey
+: 
+null
+provider
+: 
+"google"
+pushTokens
+: 
+[]
+qna
+: 
+[]
+qnaCount
+: 
+0
+ratedSessionCount
+: 
+0
+reminder
+: 
+0
+reports
+: 
+[]
+resetPasswordExpires
+: 
+null
+resetPasswordToken
+: 
+null
+revampIntroSeenAt
+: 
+"2026-12-05T15:29:30.019Z"
+role
+: 
+"6452a81f6b36d6592867c33a"
+sessionCharge
+: 
+200
+sessionCount
+: 
+0
+sessionPricing
+: 
+{isActive: false, isPriceUpdated: false, details: []}
+details
+: 
+[]
+isActive
+: 
+false
+isPriceUpdated
+: 
+false
+showFirstVisitPage
+: 
+{launchYourProfile: true}
+launchYourProfile
+: 
+true
+social_profiles
+: 
+[]
+state
+: 
+"Assam"
+stories
+: 
+[]
+streamClientToken
+: 
+"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNmEyOTc3NmMyNWMwOTgxNGMwMmRlNDRlIn0.TQrzC1gYchdNTJXsDUCrQpV8kCrZJgs0qWf0X6mw4HU"
+totalRating
+: 
+0
+trackingData
+: 
+{firstSyncedAt: null, initialUtmCampaign: null, initialUtmMedium: null, initialUtmSource: null,…}
+firstSyncedAt
+: 
+null
+initialCountryCode
+: 
+"IN"
+initialUtmCampaign
+: 
+null
+initialUtmMedium
+: 
+null
+initialUtmSource
+: 
+null
+latestCountryCode
+: 
+"IN"
+latestUtmCampaign
+: 
+"bootcamp%20final%20call"
+latestUtmMedium
+: 
+"ai%20sensy"
+latestUtmSource
+: 
+"bootcamp-mani"
+updatedAt
+: 
+"2026-12-05T16:42:58.617Z"
+userAchievements
+: 
+[]
+userEducations
+: 
+[]
+userExperiences
+: 
+[]
+userRole
+: 
+"working professional"
+username
+: 
+"pankajsoni"
+uuid
+: 
+"L02CamWePYSQCCO7"
+whatsAppPromotionalAgreement
+: 
+false
+__v
+: 
+1
+_id
+: 
+"6a29776c25c09814c02de44e"
+__v
+: 
+3
+_id
+: 
+"6a410f5ba4326b0e18e97fe5"
